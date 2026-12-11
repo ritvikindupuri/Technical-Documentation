@@ -24,6 +24,9 @@ These are the documents linked from [ritvik-portfolio.pages.dev](https://ritvik-
 | [Cirrus_Technical_Documentation.pdf](Cirrus_Technical_Documentation.pdf) | Read-only AWS security auditor |
 | [Blastline_AI_Technical_Documentation.pdf](Blastline_AI_Technical_Documentation.pdf) | AWS posture, attack paths, and allowlisted remediation |
 | [AWS_Cloud_DFIR_Technical_Documentation.pdf](AWS_Cloud_DFIR_Technical_Documentation.pdf) | GuardDuty-triggered EC2 containment and evidence capture |
+| [ResilienceOps_Technical_Documentation.pdf](ResilienceOps_Technical_Documentation.pdf) | Alert-to-fix incident response with two GitHub-issue bots and human approval |
+| [CoreOps_Technical_Documentation.pdf](CoreOps_Technical_Documentation.pdf) | SLO burn-rate alerting and a runtime quarantine operator |
+| [assumebound_Technical_Documentation.pdf](assumebound_Technical_Documentation.pdf) | Short-lived AWS credential broker for AI agents |
 
 ## Other documents in this repository
 
