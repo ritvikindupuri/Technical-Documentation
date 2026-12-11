@@ -28,6 +28,19 @@ These are the documents linked from [ritvik-portfolio.pages.dev](https://ritvik-
 | [CoreOps_Technical_Documentation.pdf](CoreOps_Technical_Documentation.pdf) | SLO burn-rate alerting and a runtime quarantine operator |
 | [assumebound_Technical_Documentation.pdf](assumebound_Technical_Documentation.pdf) | Short-lived AWS credential broker for AI agents |
 
+## Linked from portfolio project cards
+
+These open from the "View documentation" link on the matching project card.
+
+| Document | Project |
+| --- | --- |
+| [DigestWatch_Technical_Documentation.pdf](DigestWatch_Technical_Documentation.pdf) | Container image tamper watch |
+| [LiveCVE_Technical_Documentation.pdf](LiveCVE_Technical_Documentation.pdf) | Runtime filter for which image CVEs actually run |
+| [ShellReach_Technical_Documentation.pdf](ShellReach_Technical_Documentation.pdf) | Reach scanner for AI agent sandboxes |
+| [Falco_Triage_Technical_Documentation.pdf](Falco_Triage_Technical_Documentation.pdf) | Falco alert triage and rule tuning MCP server |
+| [Deflectra_Technical_Documentation.pdf](Deflectra_Technical_Documentation.pdf) | AI web application firewall |
+| [AWS_Attack_Paths_Technical_Documentation.pdf](AWS_Attack_Paths_Technical_Documentation.pdf) | Daily AWS attack path analysis by a team of agents |
+
 ## Other documents in this repository
 
 These remain available here even if they are not featured on the portfolio documentation list:
