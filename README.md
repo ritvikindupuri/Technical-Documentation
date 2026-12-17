@@ -28,6 +28,7 @@ These are the documents linked from [ritvik-portfolio.pages.dev](https://ritvik-
 | [CoreOps_Technical_Documentation.pdf](CoreOps_Technical_Documentation.pdf) | SLO burn-rate alerting and a runtime quarantine operator |
 | [assumebound_Technical_Documentation.pdf](assumebound_Technical_Documentation.pdf) | Short-lived AWS credential broker for AI agents |
 | [EgressGate_Technical_Documentation.pdf](EgressGate_Technical_Documentation.pdf) | Secretless egress proxy and credential broker for AI agent sandboxes |
+| [ForkGuard_Technical_Documentation.pdf](ForkGuard_Technical_Documentation.pdf) | Detonation sandboxes for untrusted code |
 
 ## Linked from portfolio project cards
 
