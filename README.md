@@ -27,6 +27,7 @@ These are the documents linked from [ritvik-portfolio.pages.dev](https://ritvik-
 | [ResilienceOps_Technical_Documentation.pdf](ResilienceOps_Technical_Documentation.pdf) | Alert-to-fix incident response with two GitHub-issue bots and human approval |
 | [CoreOps_Technical_Documentation.pdf](CoreOps_Technical_Documentation.pdf) | SLO burn-rate alerting and a runtime quarantine operator |
 | [assumebound_Technical_Documentation.pdf](assumebound_Technical_Documentation.pdf) | Short-lived AWS credential broker for AI agents |
+| [EgressGate_Technical_Documentation.pdf](EgressGate_Technical_Documentation.pdf) | Secretless egress proxy and credential broker for AI agent sandboxes |
 
 ## Linked from portfolio project cards
 
