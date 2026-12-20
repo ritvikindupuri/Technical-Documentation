@@ -42,6 +42,10 @@ These open from the "View documentation" link on the matching project card.
 | [Falco_Triage_Technical_Documentation.pdf](Falco_Triage_Technical_Documentation.pdf) | Falco alert triage and rule tuning MCP server |
 | [Deflectra_Technical_Documentation.pdf](Deflectra_Technical_Documentation.pdf) | AI web application firewall |
 | [AWS_Attack_Paths_Technical_Documentation.pdf](AWS_Attack_Paths_Technical_Documentation.pdf) | Daily AWS attack path analysis by a team of agents |
+| [RuleProof_Technical_Documentation.pdf](RuleProof_Technical_Documentation.pdf) | pfSense firewall verification and segmentation proving |
+| [Wireshark_MCP_Technical_Documentation.pdf](Wireshark_MCP_Technical_Documentation.pdf) | MCP server for packet analysis and network forensics |
+| [PacketSentry_Technical_Documentation.pdf](PacketSentry_Technical_Documentation.pdf) | Containerized network penetration testing with a Claude agent |
+| [PULSE_Technical_Documentation.pdf](PULSE_Technical_Documentation.pdf) | Real-time ML network and host intrusion detection |
 
 ## Other documents in this repository
 
