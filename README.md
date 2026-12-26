@@ -29,6 +29,7 @@ These are the documents linked from [ritvik-portfolio.pages.dev](https://ritvik-
 | [assumebound_Technical_Documentation.pdf](assumebound_Technical_Documentation.pdf) | Short-lived AWS credential broker for AI agents |
 | [EgressGate_Technical_Documentation.pdf](EgressGate_Technical_Documentation.pdf) | Secretless egress proxy and credential broker for AI agent sandboxes |
 | [ForkGuard_Technical_Documentation.pdf](ForkGuard_Technical_Documentation.pdf) | Detonation sandboxes for untrusted code |
+| [DOMVault_Technical_Documentation.pdf](DOMVault_Technical_Documentation.pdf) | Browser-agent sandbox and DOM isolation gateway |
 
 ## Linked from portfolio project cards
 
