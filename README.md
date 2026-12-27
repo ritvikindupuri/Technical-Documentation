@@ -30,6 +30,7 @@ These are the documents linked from [ritvik-portfolio.pages.dev](https://ritvik-
 | [EgressGate_Technical_Documentation.pdf](EgressGate_Technical_Documentation.pdf) | Secretless egress proxy and credential broker for AI agent sandboxes |
 | [ForkGuard_Technical_Documentation.pdf](ForkGuard_Technical_Documentation.pdf) | Detonation sandboxes for untrusted code |
 | [DOMVault_Technical_Documentation.pdf](DOMVault_Technical_Documentation.pdf) | Browser-agent sandbox and DOM isolation gateway |
+| [PatchGap_Technical_Documentation.pdf](PatchGap_Technical_Documentation.pdf) | Vulnerability coverage and validated detections before a patch |
 
 ## Linked from portfolio project cards
 
